@@ -268,6 +268,8 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 .about-grid { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 18px; }
 .portrait { width: 160px; height: 196px; flex: none; overflow: hidden; border-radius: 999px 999px 16px 16px; background: var(--white); box-shadow: 0 8px 20px rgba(19, 35, 69, 0.18); }
 .portrait img { width: 100%; height: 100%; object-fit: cover; }
+.about-grid > .portrait { align-self: center; width: 200px; height: 246px; }
+.about-cta { margin-top: 22px; }
 .about-copy h2 { margin-bottom: 12px; }
 .about-copy p { font-size: 1.03125rem; line-height: 1.6; margin-bottom: 14px; max-width: 60ch; }
 .about .sign { display: flex; align-items: flex-start; gap: 10px; margin-top: 18px; font-family: var(--font-hand); font-size: 1.6875rem; line-height: 1.2; }
@@ -382,7 +384,7 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 
   .about { padding: 80px 0 72px; }
   .about-grid { flex-direction: row; align-items: center; gap: 64px; }
-  .portrait { width: 300px; height: 370px; }
+  .about-grid > .portrait { width: 300px; height: 370px; }
 
   .custom { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 48px; padding: 56px; }
   .custom-steps ol { margin-top: 0; }
