@@ -183,7 +183,8 @@
     products = (shop.products || []).filter((p) => hasValue(p.name) && hasValue(p.image));
 
     // Price tiles in the hero, for categories that have a price
-    $("#price-tiles").innerHTML = CATEGORIES
+    const tiles = $("#price-tiles");
+    if (tiles) tiles.innerHTML = CATEGORIES
       .filter((c) => hasValue(prices[c.id]))
       .slice(0, 3)
       .map((c) => `<div class="price-tile"><b>${priceHtml(prices[c.id])}</b><small>${esc(c.label)}</small></div>`)
