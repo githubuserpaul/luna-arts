@@ -61,9 +61,9 @@
         <a class="icon-btn press" data-link="instagram" href="#" target="_blank" rel="noopener" aria-label="Luna on Instagram">
           <svg width="20" height="20" aria-hidden="true"><use href="#i-insta"/></svg>
         </a>
-        <a class="btn btn-sky press" data-link="whatsapp" data-message="Hi Luna! I would like to order something." href="#" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
-          <svg width="18" height="18" aria-hidden="true"><use href="#i-chat"/></svg>
-          <span>Order<span class="lg-only"> on WhatsApp</span></span>
+        <a class="btn btn-sky press" data-link="instagram-dm" href="#" target="_blank" rel="noopener" aria-label="Order on Instagram">
+          <svg width="18" height="18" aria-hidden="true"><use href="#i-insta"/></svg>
+          <span>Order<span class="lg-only"> on Instagram</span></span>
         </a>
       </div>
     </div>
@@ -125,21 +125,22 @@
       <div><svg width="26" height="26" aria-hidden="true"><use href="#i-chat"/></svg><span data-trust="2">Order in one tap</span></div>
     </div>
 
-    <!-- ================= FOR TWO (couples) — products marked "couple" in content/shop.json ================= -->
-    <section id="for-two" class="for-two" aria-labelledby="two-h" hidden>
-      <div class="wrap">
-        <div class="two-head">
-          <svg class="two-mark" width="58" height="30" viewBox="0 0 58 30" aria-hidden="true">
-            <circle cx="15" cy="15" r="11" fill="#F2D27A"/>
-            <path d="M47 4a11 11 0 1 0 6.6 19.6A9 9 0 1 1 47 4Z" fill="#132345"/>
-          </svg>
-          <div>
-            <h2 id="two-h" data-text="couples_title">For the two of you</h2>
-            <span class="hand" data-text="couples_note">made in pairs <span aria-hidden="true">♡</span></span>
-          </div>
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about" aria-labelledby="about-h">
+      <svg class="paper" preserveAspectRatio="none" aria-hidden="true"><rect width="100%" height="100%" fill="#93AFD0" filter="url(#paper)"/></svg>
+      <svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V8Q900 30 600 12T0 10Z" fill="#F3F6FA"/></svg>
+      <div class="wrap about-grid">
+        <div class="portrait">
+          <img id="about-photo" src="assets/images/luna-logo-about.jpg" alt="Luna arts and crafts logo" width="432" height="532">
         </div>
-        <p class="two-text" data-text="couples_text">Pieces that come in twos: one for you, one for your person. Lovely for couples, best friends and sisters.</p>
-        <div class="two-rail" id="two-list"></div>
+        <div class="about-copy">
+          <h2 id="about-h" data-text="about_title">Hi there! <span aria-hidden="true">♡</span></h2>
+          <div data-paras="about_text">
+          <p>I'm Luna, a girl with a big imagination and a soft spot for turning simple clay into tiny treasures. I shape and paint every keychain, bag charm and phone charm by hand, and paint little canvases too, one idea at a time.</p>
+          <p>Sometimes it's a flower, sometimes a happy star, sometimes something totally random. I'm still learning and experimenting, but every piece is made with love and patience, and I hope it brings a little smile to your day.</p>
+          </div>
+          <p class="sign"><svg width="26" height="26" aria-hidden="true"><use href="#i-moon"/></svg><span data-text="about_sign">A little clay, a little creativity and lots of love <span aria-hidden="true">♡</span></span></p>
+        </div>
       </div>
     </section>
 
@@ -173,6 +174,24 @@
       </div>
     </section>
 
+    <!-- ================= FOR TWO (couples) — products marked "couple" in content/shop.json ================= -->
+    <section id="for-two" class="for-two" aria-labelledby="two-h" hidden>
+      <div class="wrap">
+        <div class="two-head">
+          <svg class="two-mark" width="58" height="30" viewBox="0 0 58 30" aria-hidden="true">
+            <circle cx="15" cy="15" r="11" fill="#F2D27A"/>
+            <path d="M47 4a11 11 0 1 0 6.6 19.6A9 9 0 1 1 47 4Z" fill="#132345"/>
+          </svg>
+          <div>
+            <h2 id="two-h" data-text="couples_title">Two Hearts- One Craft</h2>
+            <span class="hand" data-text="couples_note">made in pairs <span aria-hidden="true">♡</span></span>
+          </div>
+        </div>
+        <p class="two-text" data-text="couples_text">Pieces that come in twos: one for you, one for your person. Lovely for couples, best friends and sisters.</p>
+        <div class="two-rail" id="two-list"></div>
+      </div>
+    </section>
+
     <!-- ================= CANVAS ART: its own row ================= -->
     <section id="canvas" class="wrap canvas-art" aria-labelledby="canvas-h" hidden>
       <div class="sec-head">
@@ -198,24 +217,6 @@
       </div>
     </section>
 
-    <!-- ================= ABOUT ================= -->
-    <section id="about" class="about" aria-labelledby="about-h">
-      <svg class="paper" preserveAspectRatio="none" aria-hidden="true"><rect width="100%" height="100%" fill="#93AFD0" filter="url(#paper)"/></svg>
-      <svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V8Q900 30 600 12T0 10Z" fill="#F3F6FA"/></svg>
-      <div class="wrap about-grid">
-        <div class="portrait">
-          <img id="about-photo" src="assets/images/luna-desk.jpg" alt="Luna's paints, brushes and a pink spiderweb charm on her work table" width="432" height="532" loading="lazy">
-        </div>
-        <div class="about-copy">
-          <h2 id="about-h" data-text="about_title">Hi there! <span aria-hidden="true">♡</span></h2>
-          <div data-paras="about_text">
-          <p>I'm Luna, a girl with a big imagination and a soft spot for turning simple clay into tiny treasures. I shape and paint every keychain, bag charm and phone charm by hand, and paint little canvases too, one idea at a time.</p>
-          <p>Sometimes it's a flower, sometimes a happy star, sometimes something totally random. I'm still learning and experimenting, but every piece is made with love and patience, and I hope it brings a little smile to your day.</p>
-          </div>
-          <p class="sign"><svg width="26" height="26" aria-hidden="true"><use href="#i-moon"/></svg><span data-text="about_sign">A little clay, a little creativity and lots of love <span aria-hidden="true">♡</span></span></p>
-        </div>
-      </div>
-    </section>
 
     <!-- ================= CUSTOM ORDERS ================= -->
     <section id="custom" class="wrap section" aria-labelledby="custom-h">

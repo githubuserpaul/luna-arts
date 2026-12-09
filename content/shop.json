@@ -23,18 +23,9 @@
       "alt": "Yellow clay star charm with a smiling face"
     },
     {
-      "name": "Golden bicycle keychain",
-      "category": "keychains",
-      "image": "assets/images/keychain-black-gold-bicycle.jpg",
-      "description": "A gold-painted bicycle on glossy black clay.",
-      "hanging": true,
-      "couple": false,
-      "alt": "Black clay keychain with a gold-painted bicycle"
-    },
-    {
       "name": "Spiderweb bag charms",
       "category": "bags",
-      "image": "assets/images/6760.jpg",
+      "image": "assets/images/bag-spiderweb-pair.jpg",
       "description": "A matching pair, one red and one pink. One for each of you.",
       "hanging": false,
       "couple": true,
@@ -57,15 +48,6 @@
       "hanging": true,
       "couple": false,
       "alt": "Round pink clay charm with a pig face"
-    },
-    {
-      "name": "Golden bouquet keychain",
-      "category": "keychains",
-      "image": "assets/images/keychain-black-gold-bouquet.jpg",
-      "description": "Gold flowers on a black clay round.",
-      "hanging": true,
-      "couple": false,
-      "alt": "Black clay keychain with a gold-painted flower bouquet"
     },
     {
       "name": "Sky blooms keychain",
@@ -93,15 +75,6 @@
       "hanging": true,
       "couple": false,
       "alt": "Small round orange clay charm with green leaves"
-    },
-    {
-      "name": "Golden fern keychain",
-      "category": "keychains",
-      "image": "assets/images/keychain-black-gold-fern.jpg",
-      "description": "A gold fern leaf on a black oval.",
-      "hanging": true,
-      "couple": false,
-      "alt": "Black oval clay keychain with a gold-painted fern"
     },
     {
       "name": "Red bloom keychain",

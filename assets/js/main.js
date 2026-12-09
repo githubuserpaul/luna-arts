@@ -94,7 +94,7 @@
     // Hero frames: a list of canvas photos that shuffle (falls back to the old two-photo fields)
     const heroList = (Array.isArray(page.hero_photos) ? page.hero_photos : [page.hero_photo_1, page.hero_photo_2]).filter(hasValue).map(imgPath);
     startHeroShuffle(heroList);
-    setImg("#about-photo", page.about_photo, "Luna's work table");
+    setImg("#about-photo", page.about_photo, "Luna arts and crafts logo");
     setImg("#collection-photo", page.collection_photo);
     if (page.show_collection === false || page.show_collection === "false") $("#collection").hidden = true;
   }
