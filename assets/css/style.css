@@ -90,15 +90,16 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 }
 
 /* ---------- Header ---------- */
-.hdr { background: var(--navy); color: var(--white); }
+.hdr { position: sticky; top: 0; z-index: 50; background: var(--navy); color: var(--white); }
+.logo-img img { height: 40px; width: auto; }
 .hdr-top { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; padding-top: 10px; padding-bottom: 4px; }
 .logo { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-right: auto; color: var(--white); text-decoration: none; }
 .hdr .logo svg { color: var(--sky); }
 .logo span { font-family: var(--font-display); font-size: 1.625rem; line-height: 1; letter-spacing: -0.02em; }
 .hdr-actions { display: flex; align-items: center; gap: 8px; }
-.nav { order: 3; width: 100%; display: flex; gap: 4px; margin: 0 -10px; overflow-x: auto; scrollbar-width: none; }
+.nav { order: 3; width: 100%; display: flex; justify-content: space-between; gap: 0; margin: 0 -8px; overflow-x: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
-.nav a { flex: none; display: flex; align-items: center; min-height: 44px; padding: 0 10px; font-size: 0.9375rem; font-weight: 500; color: var(--cloud); text-decoration: none; white-space: nowrap; }
+.nav a { flex: none; display: flex; align-items: center; min-height: 42px; padding: 0 8px; font-size: 0.9375rem; font-weight: 500; color: var(--cloud); text-decoration: none; white-space: nowrap; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; background: var(--navy); color: var(--white); padding-top: 20px; }
@@ -262,7 +263,7 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 .leave-review .hand { display: block; color: var(--navy); }
 
 /* ---------- About ---------- */
-.about { position: relative; background: var(--sky); padding: 56px 0 48px; }
+.about { position: relative; background: var(--sky); padding: 56px 0 48px; scroll-margin-top: 100px; }
 .about .wave { position: absolute; z-index: 1; left: 0; right: 0; top: -1px; width: 100%; height: 28px; }
 .about-grid { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 18px; }
 .portrait { width: 160px; height: 196px; flex: none; overflow: hidden; border-radius: 999px 999px 16px 16px; background: var(--white); box-shadow: 0 8px 20px rgba(19, 35, 69, 0.18); }
@@ -367,7 +368,8 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 @media (min-width: 880px) {
   .hdr-top { flex-wrap: nowrap; gap: 24px; padding-top: 12px; padding-bottom: 12px; }
   .logo { margin-right: 0; }
-  .nav { order: 0; width: auto; margin: 0 auto; gap: 8px; }
+  .nav { order: 0; width: auto; margin: 0 auto; gap: 12px; justify-content: center; }
+  .logo-img img { height: 46px; }
 
   .hero { padding-top: 56px; }
   .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) 440px; align-items: end; gap: 48px; }
@@ -402,3 +404,7 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
   .press:active { transform: none; }
   .card-img, .faq .plus { transition: none; }
 }
+
+/* Sticky header: keep jump links from hiding section titles under it */
+section[id] { scroll-margin-top: 110px; }
+@media (min-width: 880px) { section[id] { scroll-margin-top: 80px; } }
