@@ -94,7 +94,7 @@
     // Hero frames: a list of canvas photos that shuffle (falls back to the old two-photo fields)
     const heroList = (Array.isArray(page.hero_photos) ? page.hero_photos : [page.hero_photo_1, page.hero_photo_2]).filter(hasValue).map(imgPath);
     startHeroShuffle(heroList);
-    setImg("#about-photo", page.about_photo, "Luna arts and crafts logo");
+    setImg("#about-photo", page.about_photo, "Luna's work table");
     setImg("#collection-photo", page.collection_photo);
     if (page.show_collection === false || page.show_collection === "false") $("#collection").hidden = true;
   }
@@ -183,8 +183,7 @@
     products = (shop.products || []).filter((p) => hasValue(p.name) && hasValue(p.image));
 
     // Price tiles in the hero, for categories that have a price
-    const tiles = $("#price-tiles");
-    if (tiles) tiles.innerHTML = CATEGORIES
+    $("#price-tiles").innerHTML = CATEGORIES
       .filter((c) => hasValue(prices[c.id]))
       .slice(0, 3)
       .map((c) => `<div class="price-tile"><b>${priceHtml(prices[c.id])}</b><small>${esc(c.label)}</small></div>`)
