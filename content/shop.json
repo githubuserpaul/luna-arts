@@ -149,6 +149,15 @@
       "alt": "Two round clay badges painted with spiderwebs, one red and one pink, on a canvas tote bag"
     },
     {
+      "name": "Star shield bag charm",
+      "category": "bags",
+      "image": "assets/images/bag-charm-star-shield.jpg",
+      "description": "A round clay shield in red, white and blue with a bold white star.",
+      "hanging": false,
+      "couple": false,
+      "alt": "Round clay bag charm painted as a red, white and blue shield with a white star in the middle"
+    },
+    {
       "name": "Sun & moon canvas pair",
       "category": "canvas",
       "image": "assets/images/pair-sun-moon.jpg",
