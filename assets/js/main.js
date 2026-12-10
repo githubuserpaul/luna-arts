@@ -147,12 +147,31 @@
       const href = (links[el.dataset.link] || (() => ""))(el);
       if (href) {
         el.href = href;
+        // Instagram can't pre-fill a DM, so copy the product message for the buyer to paste
+        if (el.dataset.message) el.addEventListener("click", () => copyText(el.dataset.message));
       } else {
         el.href = "#";
         el.removeAttribute("target");
         el.addEventListener("click", (e) => { e.preventDefault(); toast("Ordering opens soon ♡ Check back in a little while."); });
       }
     });
+  }
+
+  function copyText(text) {
+    const done = () => toast("Message copied ♡ Just paste it in the chat");
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text) && done());
+    } else if (fallbackCopy(text)) done();
+  }
+  function fallbackCopy(text) {
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      const ok = document.execCommand("copy");
+      ta.remove();
+      return ok;
+    } catch (e) { return false; }
   }
 
   /* ---------- Toast ---------- */
@@ -218,7 +237,7 @@
             ${hasValue(p.description) ? `<p>${hearts(esc(p.description))}</p>` : ""}
             <div class="two-foot">
               ${hasPrice ? `<b>${priceHtml(price)}</b>` : `<b class="ask-price">On request</b>`}
-              <a class="ask press" data-link="instagram-dm" href="#" target="_blank" rel="noopener">Order on Instagram</a>
+              <a class="ask press" data-link="instagram-dm" data-message="${esc(message)}" href="#" target="_blank" rel="noopener">Order on Instagram</a>
             </div>
           </div>
         </article>`;
@@ -256,7 +275,7 @@
           ${hasPrice ? `<b>${priceHtml(price)}</b>` : `<b class="ask-price">On request</b>`}
           <span>Made to order</span>
         </div>
-        <a class="ask press" data-link="instagram-dm" href="#" target="_blank" rel="noopener">Order on Instagram</a>
+        <a class="ask press" data-link="instagram-dm" data-message="${esc(message)}" href="#" target="_blank" rel="noopener">Order on Instagram</a>
       </article>`;
   }
 

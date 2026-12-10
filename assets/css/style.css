@@ -444,3 +444,18 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 .review blockquote{font-size:1.0625rem;padding:0 8px}
 .review figcaption{font-size:.8125rem;padding:0 8px}
 @media(min-width:640px){.rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:900px}}
+/* compact Hi there on phones: logo badge left, "Hi there" beside it, the rest full width below */
+@media (max-width: 959px) {
+  .hi-main { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; row-gap: 12px; align-items: center; text-align: left; padding: 20px 20px 26px; }
+  .hi-arch { grid-column: 1; grid-row: 1 / span 2; width: 84px; align-self: center; }
+  .hi-arch-card { border-width: 3px; box-shadow: 0 8px 18px rgba(20,35,74,0.2); }
+  .hi-eyebrow { grid-column: 2; grid-row: 1; align-self: end; font-size: 10.5px; gap: 6px; letter-spacing: 0.12em; }
+  .hi h1 { grid-column: 2; grid-row: 2; align-self: start; font-size: clamp(2rem, 10vw, 2.75rem); margin: 0; }
+  .hi-text, .hi-sign, .hi-cta { grid-column: 1 / -1; }
+  .hi-text { margin-top: 6px; }
+  .hi-text p { max-width: none; font-size: 0.9375rem; line-height: 1.55; }
+  .hi-sign { font-size: 1.3rem; }
+  .hi-cta { flex-direction: row; gap: 10px; max-width: none; margin-top: 2px; }
+  .hi-btn { flex: 0 1 auto; min-height: 46px; padding: 0 22px; font-size: 0.9375rem; gap: 8px; white-space: nowrap; }
+  .hi-btn svg { width: 16px; height: 16px; }
+}
