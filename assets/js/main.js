@@ -260,11 +260,29 @@
       </article>`;
   }
 
+  /* Phones show the first few pieces, then a "Show all" button (CSS hides extras only under 640px) */
+  const PHONE_PREVIEW = 6;
+  let shopExpanded = false;
   function renderProducts() {
     const list = products.filter((p) => inGrid(p) && (currentFilter === "all" || p.category === currentFilter));
-    $("#products").innerHTML = list.map(productCard).join("");
-    wireContactLinks($("#products"));
+    const grid = $("#products");
+    grid.innerHTML = list.map(productCard).join("");
+    wireContactLinks(grid);
+    const collapse = !shopExpanded && list.length > PHONE_PREVIEW;
+    grid.classList.toggle("is-collapsed", collapse);
+    const more = $("#shop-more");
+    if (more) {
+      more.hidden = !collapse;
+      more.querySelector("span").textContent = `Show all ${list.length} pieces`;
+    }
   }
+  if ($("#shop-more")) $("#shop-more").addEventListener("click", () => {
+    shopExpanded = true;
+    $("#products").classList.remove("is-collapsed");
+    $("#shop-more").hidden = true;
+    const next = $("#products").children[PHONE_PREVIEW]; // move focus to the first newly shown piece
+    if (next) { const a = next.querySelector("a"); if (a) a.focus({ preventScroll: true }); }
+  });
 
   /* ---------- Canvas art: its own row ---------- */
   function renderCanvasRow() {
@@ -312,6 +330,60 @@
       heroVisible = entry.isIntersecting;
       stage.classList.toggle("is-paused", !entry.isIntersecting);
     }).observe(stage);
+  }
+
+  /* ---------- Phones: order bar that stays at the bottom ----------
+     Hidden while Hi there (with its own order button) or the footer is on screen,
+     and while the shop's "Show all" button is near the bottom so it never covers it. */
+  const bar = $("#sticky-order");
+  if (bar && "IntersectionObserver" in window) {
+    const seen = new Map();
+    const update = () => {
+      const off = [...seen.values()].some(Boolean);
+      bar.classList.toggle("is-off", off);
+      bar.setAttribute("aria-hidden", String(off));
+      bar.tabIndex = off ? -1 : 0;
+    };
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => seen.set(e.target, e.isIntersecting));
+      update();
+    }, { rootMargin: "0px 0px -40px 0px" });
+    ["#about", ".footer", "#shop-more"].forEach((sel) => { const el = $(sel); if (el) io.observe(el); });
+  }
+
+  /* ---------- Tap a photo to see it bigger ---------- */
+  const lb = $("#lightbox");
+  let lbReturn = null;
+  function openPhoto(img) {
+    const card = img.closest(".card, .two-card, .review");
+    const name = card && card.querySelector("h3, blockquote");
+    $("#lb-img").src = img.currentSrc || img.src;
+    $("#lb-img").alt = img.alt || "";
+    $("#lb-cap").textContent = name ? name.textContent.trim() : "";
+    lbReturn = document.activeElement;
+    lb.hidden = false;
+    document.documentElement.classList.add("lb-open");
+    requestAnimationFrame(() => lb.classList.add("is-in"));
+    $("#lb-close").focus();
+  }
+  function closePhoto() {
+    if (lb.hidden) return;
+    lb.classList.remove("is-in");
+    document.documentElement.classList.remove("lb-open");
+    lb.hidden = true;
+    if (lbReturn && lbReturn.focus) lbReturn.focus({ preventScroll: true });
+  }
+  if (lb) {
+    document.addEventListener("click", (e) => {
+      const img = e.target.closest(".card-img, .two-photo img, .review img");
+      if (img) openPhoto(img);
+    });
+    lb.addEventListener("click", (e) => { if (!e.target.closest("#lb-img")) closePhoto(); });
+    document.addEventListener("keydown", (e) => {
+      if (lb.hidden) return;
+      if (e.key === "Escape") closePhoto();
+      if (e.key === "Tab") { e.preventDefault(); $("#lb-close").focus(); } // only one control inside
+    });
   }
 
   /* ---------- Reviews ---------- */

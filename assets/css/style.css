@@ -499,3 +499,26 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
   .cb-s1{left:58px;top:8px;width:14px;height:14px}.cb-s2{left:10px;bottom:8px}
   .cb-heart{right:8px;top:6px;width:14px;height:14px}
 }
+
+/* ===== Shop "Show all", phone order bar, photo viewer ===== */
+.more-wrap { display: flex; justify-content: center; margin-top: 18px; }
+.more-wrap[hidden] { display: none; }
+.more-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: var(--pill); border: 1.5px solid var(--navy); background: var(--white); color: var(--navy); font: 700 0.9375rem var(--font-body); cursor: pointer; }
+@media (max-width: 639px) { .grid.is-collapsed > .card:nth-child(n+7) { display: none; } }
+@media (min-width: 640px) { .more-wrap { display: none; } }
+
+.sticky-order { position: fixed; z-index: 40; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; border-radius: var(--pill); background: var(--navy); color: var(--white); font-weight: 700; font-size: 1rem; text-decoration: none; box-shadow: 0 10px 26px rgba(19, 35, 69, 0.32); transition: transform 300ms var(--ease-out), opacity 250ms ease; }
+.sticky-order.is-off { transform: translateY(150%); opacity: 0; pointer-events: none; }
+@media (min-width: 640px) { .sticky-order { display: none; } }
+@media (max-width: 639px) { .toast { bottom: calc(76px + env(safe-area-inset-bottom)); } }
+
+.card-img, .two-photo img, .review img { cursor: zoom-in; }
+.lb { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 64px 16px 24px; background: rgba(10, 18, 38, 0.86); opacity: 0; transition: opacity 200ms ease; }
+.lb[hidden] { display: none; }
+.lb.is-in { opacity: 1; }
+.lb-fig { display: flex; flex-direction: column; align-items: center; gap: 12px; margin: 0; }
+.lb-fig img { max-width: min(92vw, 760px); max-height: 78vh; width: auto; height: auto; border-radius: 16px; background: var(--white); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45); }
+.lb-fig figcaption { color: var(--white); font-weight: 600; text-align: center; }
+.lb-x { position: absolute; top: max(14px, env(safe-area-inset-top)); right: 14px; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: var(--white); color: var(--navy); cursor: pointer; }
+html.lb-open { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { .sticky-order, .lb { transition: none; } }

@@ -7,14 +7,17 @@
   <meta name="description" content="Keychains, bag charms, phone charms and little canvases, shaped and painted by hand by Luna. Every piece can be made again just for you.">
   <meta name="theme-color" content="#132345">
 
-  <!-- Link previews on WhatsApp / Instagram. After the site is online,
-       change og:image and og:url to the full address, e.g. https://yoursite.com/assets/img/og-image.jpg -->
+  <!-- Link previews on WhatsApp / Instagram. These must be full web addresses,
+       or apps show no picture. If the site moves to a new address, change both. -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Luna — handmade clay charms & canvas art">
   <meta property="og:description" content="Tiny clay charms and moonlit canvases, made just for you. Keychains from ₹90 · Phone charms from ₹70.">
-  <meta property="og:image" content="assets/img/og-image.jpg">
-  <meta property="og:url" content="">
+  <meta property="og:image" content="https://luna-arts.netlify.app/assets/img/og-image.jpg">
+  <meta property="og:image:alt" content="Luna's handmade clay charms and canvases">
+  <meta property="og:url" content="https://luna-arts.netlify.app/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://luna-arts.netlify.app/assets/img/og-image.jpg">
+  <link rel="canonical" href="https://luna-arts.netlify.app/">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -102,6 +105,9 @@
       </div>
       <div class="chips" id="filters" role="group" aria-label="Filter by category"></div>
       <div class="grid" id="products"></div>
+      <div class="more-wrap" id="shop-more" hidden>
+        <button type="button" class="more-btn press" aria-controls="products"><span>Show all pieces</span><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button>
+      </div>
 
       
     </section>
@@ -201,6 +207,18 @@
 
   <!-- Small message shown when contact details aren't filled in yet -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Phones: an order button that stays at the bottom while scrolling -->
+  <a class="sticky-order press is-off" id="sticky-order" data-link="instagram-dm" href="#" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1"><svg width="20" height="20" aria-hidden="true"><use href="#i-insta"/></svg><span>Order on Instagram</span></a>
+
+  <!-- Tap a photo to see it bigger -->
+  <div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+    <figure class="lb-fig">
+      <img id="lb-img" src="" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button type="button" class="lb-x" id="lb-close" aria-label="Close photo"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
 
   <script src="assets/js/main.js"></script>
 </body>
