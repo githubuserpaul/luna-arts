@@ -82,7 +82,7 @@
     });
 
     // Custom order steps
-    if (Array.isArray(page.custom_steps) && page.custom_steps.length) {
+    if ($("#custom-steps") && Array.isArray(page.custom_steps) && page.custom_steps.length) {
       $("#custom-steps").innerHTML = page.custom_steps
         .filter(hasValue)
         .map((s, i) => `<li><span class="num">${i + 1}</span><span>${hearts(esc(s))}</span></li>`)

@@ -147,19 +147,12 @@ content:
       - name: about_photo
         label: About · photo
         type: image
-      - name: custom_eyebrow
-        label: Custom orders · handwritten line
-        type: string
       - name: custom_title
         label: Custom orders · title
         type: string
       - name: custom_text
-        label: Custom orders · text
-        type: text
-      - name: custom_steps
-        label: Custom orders · steps
+        label: Custom orders · short line
         type: string
-        list: { min: 1, max: 5 }
       - name: faq_title
         label: FAQ · title
         type: string
