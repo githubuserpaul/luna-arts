@@ -472,3 +472,8 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 }
 /* tighter gap between Little canvases and the reviews */
 #reviews { padding-top: 8px; }
+/* keep Hi there text above any decoration so nothing can cover it */
+.hi-text, .hi-sign, .hi-cta, .hi h1 { position: relative; z-index: 2; }
+/* Two Hearts: price sits right under the text, each card only as tall as it needs */
+.two-rail { align-items: flex-start; }
+.two-foot { margin-top: 4px; }
