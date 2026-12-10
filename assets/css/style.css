@@ -459,3 +459,14 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
   .hi-btn { flex: 0 1 auto; min-height: 46px; padding: 0 22px; font-size: 0.9375rem; gap: 8px; white-space: nowrap; }
   .hi-btn svg { width: 16px; height: 16px; }
 }
+
+/* order buttons: icon + label, never spill out of small cards */
+.ask { gap: 7px; padding: 0 12px; white-space: nowrap; }
+.ask svg { flex: none; }
+@media (max-width: 639px) {
+  .two-foot { flex-direction: column; align-items: stretch; gap: 10px; }
+  .two-foot .ask { width: 100%; }
+}
+@media (max-width: 419px) {
+  .card .ask .ask-long { display: none; }
+}

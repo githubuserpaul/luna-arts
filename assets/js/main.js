@@ -237,7 +237,7 @@
             ${hasValue(p.description) ? `<p>${hearts(esc(p.description))}</p>` : ""}
             <div class="two-foot">
               ${hasPrice ? `<b>${priceHtml(price)}</b>` : `<b class="ask-price">On request</b>`}
-              <a class="ask press" data-link="instagram-dm" data-message="${esc(message)}" href="#" target="_blank" rel="noopener">Order on Instagram</a>
+              <a class="ask press" data-link="instagram-dm" data-message="${esc(message)}" href="#" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#i-insta"></use></svg><span>Order<span class="ask-long"> on Instagram</span></span></a>
             </div>
           </div>
         </article>`;
@@ -275,7 +275,7 @@
           ${hasPrice ? `<b>${priceHtml(price)}</b>` : `<b class="ask-price">On request</b>`}
           <span>Made to order</span>
         </div>
-        <a class="ask press" data-link="instagram-dm" data-message="${esc(message)}" href="#" target="_blank" rel="noopener">Order on Instagram</a>
+        <a class="ask press" data-link="instagram-dm" data-message="${esc(message)}" href="#" target="_blank" rel="noopener"><svg width="16" height="16" aria-hidden="true"><use href="#i-insta"></use></svg><span>Order<span class="ask-long"> on Instagram</span></span></a>
       </article>`;
   }
 
