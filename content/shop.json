@@ -5,6 +5,15 @@
   },
   "products": [
     {
+      "name": "Panda keychain",
+      "category": "keychains",
+      "image": "assets/images/keychain-panda.jpg",
+      "description": "A sleepy little panda face.",
+      "hanging": true,
+      "couple": false,
+      "alt": "Panda keychain"
+    },
+    {
       "name": "Pink daisy keychain",
       "category": "keychains",
       "image": "assets/images/keychain-white-pink-flower.jpg",
@@ -12,6 +21,15 @@
       "hanging": true,
       "couple": false,
       "alt": "White clay keychain painted with a pink daisy"
+    },
+    {
+      "name": "Cherry keychain",
+      "category": "keychains",
+      "image": "assets/images/keychain-cherry.jpg",
+      "description": "Two red cherries with a stitched edge.",
+      "hanging": true,
+      "couple": false,
+      "alt": "Cherry keychain"
     },
     {
       "name": "Smiley star charm",
@@ -23,22 +41,13 @@
       "alt": "Yellow clay star charm with a smiling face"
     },
     {
-      "name": "Golden bicycle keychain",
+      "name": "Avocado keychain",
       "category": "keychains",
-      "image": "assets/images/keychain-black-gold-bicycle.jpg",
-      "description": "A gold-painted bicycle on glossy black clay.",
+      "image": "assets/images/keychain-avocado.jpg",
+      "description": "A happy avocado, pit and all.",
       "hanging": true,
       "couple": false,
-      "alt": "Black clay keychain with a gold-painted bicycle"
-    },
-    {
-      "name": "Spiderweb bag charms",
-      "category": "bags",
-      "image": "assets/images/6760.jpg",
-      "description": "A matching pair, one red and one pink. One for each of you.",
-      "hanging": false,
-      "couple": true,
-      "alt": "Two round clay bag charms painted with spiderwebs, one red and one pink"
+      "alt": "Avocado keychain"
     },
     {
       "name": "Sunny bouquet keychain",
@@ -50,6 +59,15 @@
       "alt": "Yellow clay keychain painted with peach flowers"
     },
     {
+      "name": "Onigiri keychain",
+      "category": "keychains",
+      "image": "assets/images/keychain-onigiri.jpg",
+      "description": "A smiling rice ball with blushing cheeks.",
+      "hanging": true,
+      "couple": false,
+      "alt": "Onigiri keychain"
+    },
+    {
       "name": "Piggy charm",
       "category": "charms",
       "image": "assets/images/phone-charm-piggy.jpg",
@@ -59,13 +77,13 @@
       "alt": "Round pink clay charm with a pig face"
     },
     {
-      "name": "Golden bouquet keychain",
+      "name": "Blue blossom keychain",
       "category": "keychains",
-      "image": "assets/images/keychain-black-gold-bouquet.jpg",
-      "description": "Gold flowers on a black clay round.",
+      "image": "assets/images/keychain-blue-blossom.jpg",
+      "description": "Tiny blue flowers on white.",
       "hanging": true,
       "couple": false,
-      "alt": "Black clay keychain with a gold-painted flower bouquet"
+      "alt": "Blue blossom keychain"
     },
     {
       "name": "Sky blooms keychain",
@@ -75,6 +93,15 @@
       "hanging": true,
       "couple": false,
       "alt": "Light blue clay keychain painted with white wildflowers"
+    },
+    {
+      "name": "Lotus pond keychain",
+      "category": "keychains",
+      "image": "assets/images/keychain-lotus.jpg",
+      "description": "A pink lotus on a little pond.",
+      "hanging": true,
+      "couple": false,
+      "alt": "Lotus pond keychain"
     },
     {
       "name": "Pastel arc keychain",
@@ -95,15 +122,6 @@
       "alt": "Small round orange clay charm with green leaves"
     },
     {
-      "name": "Golden fern keychain",
-      "category": "keychains",
-      "image": "assets/images/keychain-black-gold-fern.jpg",
-      "description": "A gold fern leaf on a black oval.",
-      "hanging": true,
-      "couple": false,
-      "alt": "Black oval clay keychain with a gold-painted fern"
-    },
-    {
       "name": "Red bloom keychain",
       "category": "keychains",
       "image": "assets/images/keychain-mint-red-flower.jpg",
@@ -122,9 +140,18 @@
       "alt": "Pink clay star keychain with a magenta swirl"
     },
     {
+      "name": "Spiderweb bag charms",
+      "category": "bags",
+      "image": "assets/images/pair-spiderweb.jpg",
+      "description": "A matching pair, one red and one pink. One for each of you.",
+      "hanging": false,
+      "couple": true,
+      "alt": "Two round clay badges painted with spiderwebs, one red and one pink, on a canvas tote bag"
+    },
+    {
       "name": "Sun & moon canvas pair",
       "category": "canvas",
-      "image": "assets/images/canvas-sun-and-moon-pair.jpg",
+      "image": "assets/images/pair-sun-moon.jpg",
       "description": "Two little canvases that join into one sky. One for you, one for them.",
       "hanging": false,
       "couple": true,
@@ -133,7 +160,7 @@
     {
       "name": "Hope",
       "category": "canvas",
-      "image": "assets/images/canvas-hope.jpg",
+      "image": "assets/images/pair-hope.jpg",
       "description": "Two little canvases that spell hope, with a pink bloom.",
       "hanging": false,
       "couple": true,
@@ -142,7 +169,7 @@
     {
       "name": "Moonlit hills",
       "category": "canvas",
-      "image": "assets/images/canvas-moonlit-hills-card.jpg",
+      "image": "assets/images/canvas-moonlit-hills-new.jpg",
       "description": "Blue hills under a pale yellow moon.",
       "hanging": false,
       "couple": false,

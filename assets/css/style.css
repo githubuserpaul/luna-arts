@@ -402,3 +402,11 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
   .press:active { transform: none; }
   .card-img, .faq .plus { transition: none; }
 }
+
+
+/* ---- Dec 2026 refresh: Hi there opens the page, logo in About, taller canvas cards ---- */
+.about-top { padding-top: 28px; }
+.about .wave{display:none}
+.about #about-photo{object-fit:contain;background:#132345;aspect-ratio:1/1;height:auto;border-radius:20px}
+.about .portrait{border-radius:20px;height:auto!important;aspect-ratio:1/1;background:#132345}
+.canvas-row .ph{aspect-ratio:4/5!important}

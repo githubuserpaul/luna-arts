@@ -94,9 +94,9 @@
     // Hero frames: a list of canvas photos that shuffle (falls back to the old two-photo fields)
     const heroList = (Array.isArray(page.hero_photos) ? page.hero_photos : [page.hero_photo_1, page.hero_photo_2]).filter(hasValue).map(imgPath);
     startHeroShuffle(heroList);
-    setImg("#about-photo", page.about_photo, "Luna's work table");
+    setImg("#about-photo", page.about_photo, "Luna Arts and Crafts logo");
     setImg("#collection-photo", page.collection_photo);
-    if (page.show_collection === false || page.show_collection === "false") $("#collection").hidden = true;
+    if ((page.show_collection === false || page.show_collection === "false") && $("#collection")) $("#collection").hidden = true;
   }
 
   /* ---------- Hero: the two framed canvases shuffle through her paintings ---------- */
@@ -183,7 +183,7 @@
     products = (shop.products || []).filter((p) => hasValue(p.name) && hasValue(p.image));
 
     // Price tiles in the hero, for categories that have a price
-    $("#price-tiles").innerHTML = CATEGORIES
+    const tiles = $("#price-tiles"); if (tiles) tiles.innerHTML = CATEGORIES
       .filter((c) => hasValue(prices[c.id]))
       .slice(0, 3)
       .map((c) => `<div class="price-tile"><b>${priceHtml(prices[c.id])}</b><small>${esc(c.label)}</small></div>`)
@@ -218,7 +218,7 @@
             ${hasValue(p.description) ? `<p>${hearts(esc(p.description))}</p>` : ""}
             <div class="two-foot">
               ${hasPrice ? `<b>${priceHtml(price)}</b>` : `<b class="ask-price">On request</b>`}
-              <a class="ask press" data-link="whatsapp" data-message="${esc(message)}" href="#" target="_blank" rel="noopener">${hasPrice ? "Ask for this pair" : "Ask for price"}</a>
+              <a class="ask press" data-link="instagram-dm" href="#" target="_blank" rel="noopener">Order on Instagram</a>
             </div>
           </div>
         </article>`;
@@ -256,7 +256,7 @@
           ${hasPrice ? `<b>${priceHtml(price)}</b>` : `<b class="ask-price">On request</b>`}
           <span>Made to order</span>
         </div>
-        <a class="ask press" data-link="whatsapp" data-message="${esc(message)}" href="#" target="_blank" rel="noopener">${hasPrice ? "Ask to buy" : "Ask for price"}</a>
+        <a class="ask press" data-link="instagram-dm" href="#" target="_blank" rel="noopener">Order on Instagram</a>
       </article>`;
   }
 
@@ -268,7 +268,7 @@
 
   /* ---------- Canvas art: its own row ---------- */
   function renderCanvasRow() {
-    const list = products.filter((p) => p.category === "canvas");
+    const list = products.filter((p) => p.category === "canvas" && !isOn(p.couple));
     $("#canvas").hidden = !list.length;
     $("#canvas-list").innerHTML = list.map(productCard).join("");
     wireContactLinks($("#canvas-list"));

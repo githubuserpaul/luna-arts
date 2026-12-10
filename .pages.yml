@@ -85,7 +85,7 @@ content:
             description: Turn on for keychains and charms (adds the little keyring and the swing). Turn off for canvases.
             type: boolean
           - name: couple
-            label: Show in "For the two of you"
+            label: Show in "Two Hearts - One Craft"
             description: Turn on for pieces that come as a pair (shown in the couples section near the top, and in the shop).
             type: boolean
           - name: alt
@@ -100,28 +100,6 @@ content:
     path: content/page.json
     format: json
     fields:
-      - name: hero_eyebrow
-        label: Top · small handwritten line
-        type: string
-      - name: hero_title
-        label: Top · big headline
-        type: string
-      - name: hero_highlight
-        label: Top · word to colour blue
-        description: Must be a word from the headline, e.g. moonlit
-        type: string
-      - name: hero_text
-        label: Top · intro text
-        type: text
-      - name: hero_photos
-        label: Top · framed paintings (they shuffle)
-        description: Add your canvas photos here. The two frames take turns showing them, in this order. Close-up photos of just the painting look best.
-        type: image
-        list: { min: 1, max: 10 }
-      - name: trust
-        label: Three little promises (under the hills)
-        type: string
-        list: { min: 3, max: 3 }
       - name: couples_title
         label: Couples · title
         type: string
@@ -141,22 +119,6 @@ content:
         label: Word before prices
         description: Shown before every price, e.g. "from" gives "from ₹90". Leave empty to show just "₹90".
         type: string
-      - name: collection_note
-        label: Collection photo · handwritten note
-        type: string
-      - name: collection_title
-        label: Collection photo · title
-        type: string
-      - name: collection_text
-        label: Collection photo · text
-        type: text
-      - name: collection_photo
-        label: Collection photo · photo
-        description: One photo of lots of pieces together, shown under the shop.
-        type: image
-      - name: show_collection
-        label: Collection photo · show it
-        type: boolean
       - name: canvas_title
         label: Canvases · title
         type: string
@@ -270,13 +232,13 @@ content:
 
   # ---------------------------------------------------------------- CONTACT
   - name: contact
-    label: WhatsApp & Instagram
+    label: Instagram
     type: file
     path: content/contact.json
     format: json
     fields:
       - name: whatsapp
-        label: WhatsApp number
+        label: WhatsApp number (not used on the site yet)
         description: With country code, digits only, e.g. 919494293902
         type: string
       - name: instagram
