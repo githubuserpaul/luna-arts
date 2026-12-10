@@ -406,6 +406,9 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
 
 /* ---- Dec 2026 refresh ---- */
 .canvas-row .ph{aspect-ratio:4/5!important}
+/* bigger canvas frames */
+.canvas-row .card{flex:0 0 84%}
+@media(min-width:640px){.canvas-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;max-width:880px}}
 
 /* Hi there: "soft paper & clay" (opens the page) */
 .hi { background-color: #dfe7f3; background-image: radial-gradient(rgba(20,35,74,0.09) 1.2px, transparent 1.3px); background-size: 22px 22px; color: #14234a; }
@@ -435,3 +438,9 @@ h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.75re
   .hi-sign { font-size: 2rem; }
   .hi-cta { flex-direction: row; flex-wrap: wrap; max-width: none; width: auto; }
 }
+
+/* smaller review cards */
+.review{flex:0 0 66%;gap:10px;padding:8px 8px 14px}
+.review blockquote{font-size:1.0625rem;padding:0 8px}
+.review figcaption{font-size:.8125rem;padding:0 8px}
+@media(min-width:640px){.rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:900px}}

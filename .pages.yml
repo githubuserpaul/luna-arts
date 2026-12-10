@@ -131,9 +131,6 @@ content:
       - name: reviews_title
         label: Reviews · title
         type: string
-      - name: reviews_note
-        label: Reviews · handwritten note
-        type: string
       - name: review_ask
         label: Reviews · invitation to send a review
         type: text
