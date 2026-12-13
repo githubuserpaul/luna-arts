@@ -5,6 +5,33 @@
   },
   "products": [
     {
+      "name": "Kitty",
+      "category": "keychains",
+      "image": "assets/images/keychain-kitty-star.jpg",
+      "description": "A sleepy white kitty hugging a sunny yellow star.",
+      "hanging": true,
+      "couple": false,
+      "alt": "Yellow clay star keychain with a white cat lying on it"
+    },
+    {
+      "name": "Teddy",
+      "category": "keychains",
+      "image": "assets/images/pair-teddy.jpg",
+      "description": "A matching bear pair, one cream with a red bow and one brown. One for each of you.",
+      "hanging": false,
+      "couple": true,
+      "alt": "Two clay bear keychains, a cream bear with a red bow and a brown bear"
+    },
+    {
+      "name": "Octo",
+      "category": "keychains",
+      "image": "assets/images/pair-octo.jpg",
+      "description": "A matching octopus pair in blue and mint, with blushing cheeks. One for each of you.",
+      "hanging": false,
+      "couple": true,
+      "alt": "Two smiling clay octopus keychains, one blue and one mint"
+    },
+    {
       "name": "Panda keychain",
       "category": "keychains",
       "image": "assets/images/keychain-panda.jpg",
